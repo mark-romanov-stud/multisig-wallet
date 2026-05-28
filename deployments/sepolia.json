@@ -1,0 +1,23 @@
+{
+  "network": "sepolia",
+  "wallet": "0xf77b76afD52070e841DB82Bec2659997A6fF2cAd",
+  "owners": [
+    "0xE55B2A96c64296092fcE5eF836085E96210d1fcb",
+    "0x34c8517bf71203d4d3E7EBD074E01DE2B9ce2414"
+  ],
+  "requiredConfirmations": 2,
+  "recipient": "0xE55B2A96c64296092fcE5eF836085E96210d1fcb",
+  "transferAmount": "1000000000000000",
+  "initialFunding": "3000000000000000",
+  "deploymentTx": "0xc3ae1d4c54398b1a40702dde1d388abaa33d8dfe9df8c81286c16c332dd6dae7",
+  "fundingTx": "0x7bfe69f1f9565a0c3a5c78c730b106d73a055006fac3437b207b949b32714648",
+  "submitTx": "0x1dfaba8fa02b99cf94eebc8279f98dd3ebc82a81bf1157cbac8d43e4eab6b6d2",
+  "txIndex": "0",
+  "confirmTx1": "0xc26c5b213eb6f4284cf840dc3e0ec96a6ec3303003005745744acd1522695079",
+  "confirmTx2": "0x3a868560caab9f9062261be4f74fa00eedec6742352334dc88b26e39f7093fe7",
+  "executeTx": "0x854f4e9d2584c758386d228c0f7cbeae34641aa1684a998ecb227c6a9cdb00a1",
+  "transactionExecuted": true,
+  "transactionConfirmations": "2",
+  "walletBalance": "2000000000000000",
+  "recipientBalance": "12813211809995179"
+}

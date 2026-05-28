@@ -1,0 +1,25 @@
+{
+  "name": "multisig-wallet-assignment",
+  "version": "1.0.0",
+  "description": "Multi-signature wallet assignment built with Hardhat.",
+  "type": "module",
+  "main": "hardhat.config.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "demo:local": "hardhat run scripts/demo-lifecycle.js --network localhost",
+    "demo:sepolia": "hardhat run scripts/sepolia-lifecycle.js --network sepolia"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.12",
+    "@nomicfoundation/hardhat-toolbox-mocha-ethers": "^3.0.6",
+    "chai": "^6.2.2",
+    "ethers": "^6.16.0",
+    "hardhat": "^3.5.1",
+    "mocha": "^11.7.6"
+  }
+}
